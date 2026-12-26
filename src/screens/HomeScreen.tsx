@@ -196,7 +196,7 @@ export const HomeScreen: React.FC<HomeScreenProps> = ({
         <div className="mt-5">
           <button type="button" className="btn-lime" onClick={onStartWorkout}>
             <Activity className="h-[18px] w-[18px]" strokeWidth={2.6} />
-            Add activity
+            Start Workout
             <ArrowRight className="h-[18px] w-[18px]" strokeWidth={2.6} />
           </button>
           {mode === 'demo' && holder?.isDemoBot && (
