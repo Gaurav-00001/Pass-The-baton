@@ -236,8 +236,7 @@ export const App: React.FC = () => {
   const incomingSuggestedMove = getMoveById(incomingSuggestedMoveId);
 
   const showBottomBar = Boolean(snapshot) && (screen === 'home' || screen === 'addactivity' || screen === 'checkin' || screen === 'crew' || screen === 'rewards');
-  const isMyTurn = Boolean(snapshot && snapshot.crew.currentHolderId === snapshot.currentMemberId);
-
+  
   return (
     <div className="app-stage">
       <main className="phone-frame" aria-label="Pass the Baton app">
@@ -271,7 +270,7 @@ export const App: React.FC = () => {
         ) : screen === 'home' ? (
           <HomeScreen
             snapshot={snapshot}
-            onStartWorkout={() => setScreen('addactivity')}
+            onStartWorkout={() => setScreen('checkin')}
             onPassNotToday={handleOpenSkipPass}
             onOpenCrew={() => setScreen('crew')}
             onRefresh={handleRefresh}
